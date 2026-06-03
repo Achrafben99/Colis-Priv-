@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colis Privé - Services</title>
+  <style>
+    :root { --primary:#1f5fff; --secondary:#ff6b6b; --accent:#4ecdc4; --success:#00d4aa; --surface:#ffffff; --text:#0f172a; --muted:#64748b; --light-bg:#f0f9ff; --radius:28px; --shadow:0 24px 60px rgba(31,95,255,.12); --shadow-lg:0 40px 80px rgba(31,95,255,.16); font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{min-height:100vh;background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 50%,#f5f3ff 100%);color:var(--text);overflow-x:hidden;}
+    a{text-decoration:none;color:inherit;}
+    .page{width:min(1280px,calc(100%-40px));margin:0 auto;padding:36px 0 60px;}
+    .header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 32px;border-radius:20px;background:rgba(255,255,255,.92);box-shadow:0 12px 40px rgba(15,23,42,.12);backdrop-filter:blur(16px);margin-bottom:48px;position:sticky;top:20px;z-index:100;}
+    .brand{font-weight:900;font-size:1.4rem;letter-spacing:-.03em;background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+    .nav{display:flex;flex-wrap:wrap;gap:28px;font-size:1rem;font-weight:600;}
+    .nav a{position:relative;color:var(--muted);transition:all .3s cubic-bezier(.4,0,.2,1);}
+    .nav a::after{content:'';position:absolute;bottom:-6px;left:0;width:0;height:3px;background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:2px;transition:width .3s cubic-bezier(.4,0,.2,1);}
+    .nav a:hover{color:var(--primary);}
+    .nav a:hover::after{width:100%;}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin-bottom:52px;}
+    .page-title{font-size:clamp(2.6rem,4vw,3.8rem);margin-bottom:28px;font-weight:900;background:linear-gradient(135deg,var(--text),var(--primary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-.02em;}
+    .subtitle{color:var(--muted);max-width:640px;line-height:1.8;font-size:1.08rem;}
+    .card{background:var(--surface);border-radius:24px;padding:40px;border:1.5px solid rgba(31,95,255,.1);box-shadow:var(--shadow);}
+    .card h2{font-weight:800;font-size:1.35rem;margin-bottom:20px;color:var(--text);}
+    .card p{color:var(--muted);line-height:1.9;}
+    .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;}
+    .service-card{background:var(--surface);border-radius:24px;padding:36px;border:1.5px solid rgba(31,95,255,.1);box-shadow:var(--shadow);transition:all .3s cubic-bezier(.4,0,.2,1);position:relative;overflow:hidden;}
+    .service-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,var(--primary),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .3s ease;}
+    .service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:var(--primary);}
+    .service-card:hover::before{transform:scaleX(1);}
+    .service-card span{display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:16px;background:linear-gradient(135deg,rgba(31,95,255,.12),rgba(78,205,196,.12));font-size:1.8rem;margin-bottom:24px;}
+    .service-card h3{margin-bottom:16px;font-size:1.28rem;font-weight:800;color:var(--text);}
+    .service-card p{color:var(--muted);line-height:1.85;font-size:1.02rem;}
+    .footer{text-align:center;color:var(--muted);font-size:1rem;margin-top:60px;padding-top:40px;border-top:1.5px solid rgba(31,95,255,.1);}
+    @media(max-width:1024px){.hero{grid-template-columns:1fr;}.services-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:720px){.header{flex-direction:column;align-items:flex-start;position:relative;top:0;}.nav{gap:16px;}.services-grid{grid-template-columns:1fr;}.page{width:min(100%,calc(100%-24px));}}  
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="brand">Colis<span>Privé</span></div>
+      <nav class="nav">
+        <a href="Index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="saisie.html">Saisir info</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1 class="page-title">Nos services de livraison privée</h1>
+        <p class="subtitle">Découvrez des prestations adaptées à chaque besoin, qu'il s'agisse d'une simple course de colis ou d'une livraison rapide et confidentielle pour les documents sensibles.</p>
+      </div>
+      <div class="card">
+        <h2 style="margin-bottom:18px;">Pourquoi choisir Colis Privé ?</h2>
+        <p style="color:var(--muted);line-height:1.8;">Nous garantissons une prise en charge personnalisée, des chauffeurs professionnels et un suivi continu pour assurer la livraison dans les meilleures conditions.</p>
+      </div>
+    </section>
+
+    <section class="services-grid">
+      <article class="service-card">
+        <span>🚚</span>
+        <h3>Livraison urgente</h3>
+        <p>Service express 4-6h, idéal pour les colis qui doivent arriver le plus rapidement possible.</p>
+      </article>
+      <article class="service-card">
+        <span>📦</span>
+        <h3>Course standard</h3>
+        <p>Solution économique avec un suivi complet et un délai 24-48h pour vos colis moins pressés.</p>
+      </article>
+      <article class="service-card">
+        <span>🔒</span>
+        <h3>Transport confidentiel</h3>
+        <p>Livraison sécurisée avec remise en main propre et confidentialité renforcée pour les envois sensibles.</p>
+      </article>
+      <article class="service-card">
+        <span>📍</span>
+        <h3>Suivi temps réel</h3>
+        <p>Accédez à la position du colis à chaque instant et recevez des alertes sur l'avancement.</p>
+      </article>
+      <article class="service-card">
+        <span>🕒</span>
+        <h3>Créneaux personnalisés</h3>
+        <p>Choisissez une fenêtre de livraison adaptée à vos besoins professionnels ou privés.</p>
+      </article>
+      <article class="service-card">
+        <span>👥</span>
+        <h3>Support dédié</h3>
+        <p>Une équipe disponible pour répondre à vos questions et superviser vos expéditions.</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      © 2026 Colis Privé - Services de livraison de colis privés.
+    </footer>
+  </div>
+</body>
+</html>
